@@ -1,0 +1,19 @@
+{
+  "name": "seo-optimizer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/agent.ts"
+  },
+  "dependencies": {
+    "@openserv-labs/sdk": "latest",
+    "@openserv-labs/client": "latest",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
